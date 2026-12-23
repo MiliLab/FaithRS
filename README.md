@@ -1,31 +1,30 @@
 <div align="center">
 
-# FaithRS：Hallucination-aware Faithful Reasoning in Remote Sensing
+# FaithRS
+
+**Hallucination-aware Faithful Reasoning in Remote Sensing**
 
 <p align="center">
   <a href="https://arxiv.org/abs/2610.18369"><img src="https://img.shields.io/badge/arXiv-2610.18369-b31b1b.svg" alt="arXiv"></a>
+  <a href="https://aaai.org/"><img src="https://img.shields.io/badge/AAAI-2027-4b44ce.svg" alt="AAAI 2027"></a>
   <a href="https://github.com/MiliLab/FaithRS/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-green.svg" alt="License"></a>
 </p>
 
 <p align="center">
-  Yi Liu<sup>1,2,3,4,5</sup>,
+  Yi Liu<sup>1,2</sup>,
   Jing Zhang<sup>1,2,*</sup>,
   Xiang Feng<sup>1</sup>,
-  Xiaoyu Tian<sup>7</sup>,
-  Haonan Guo<sup>2,6</sup>,
-  Di Wang<sup>1,2,3,4,5</sup>,
+  Xiaoyu Tian<sup>3</sup>,
+  Haonan Guo<sup>1,2</sup>,
+  Di Wang<sup>1,2</sup>,
   Zengmao Wang<sup>1</sup>,
-  Bo Du<sup>1,2,3,4,5,*</sup>
+  Bo Du<sup>1,2*</sup>
 </p>
 
 <p align="center">
   <sup>1</sup>School of Computer Science, Wuhan University &nbsp;·&nbsp;
-  <sup>2</sup>Zhongguancun Academy<br>
-  <sup>3</sup>NERCMS, WHU &nbsp;·&nbsp;
-  <sup>4</sup>Institute of AI, WHU &nbsp;·&nbsp;
-  <sup>5</sup>Hubei Key Lab of MMNCC, WHU &nbsp;·&nbsp;
-  <sup>6</sup>LIESMARS, WHU &nbsp;·&nbsp;
-  <sup>7</sup>Chongqing University<br>
+  <sup>2</sup>Zhongguancun Academy &nbsp;·&nbsp;
+  <sup>3</sup>Chongqing University<br>
   <sup>*</sup>Corresponding authors: <code>jingzhang.cv@gmail.com</code>, <code>dubo@whu.edu.cn</code>
 </p>
 
@@ -41,6 +40,8 @@
 ---
 
 ## News & Release Plan
+
+- **[2026.12]** Accepted to **AAAI 2027**!
 - **[2026.10]** Paper available on [arXiv:2610.18369](https://arxiv.org/abs/2610.18369).
 - **Release Checklist:**
   - [x] Codebase (data construction, detector & generator training, inference, evaluation)
