@@ -6,7 +6,6 @@
 
 <p align="center">
   <a href="https://arxiv.org/abs/2610.18369"><img src="https://img.shields.io/badge/arXiv-2610.18369-b31b1b.svg" alt="arXiv"></a>
-  <a href="https://aaai.org/"><img src="https://img.shields.io/badge/AAAI-2027-4b44ce.svg" alt="AAAI 2027"></a>
   <a href="https://github.com/MiliLab/FaithRS/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-green.svg" alt="License"></a>
 </p>
 
@@ -44,8 +43,6 @@
 ---
 
 ## News & Release Plan
-
-- **[2026.12]** Accepted to **AAAI 2027**!
 - **[2026.10]** Paper available on [arXiv:2610.18369](https://arxiv.org/abs/2610.18369).
 - **Release Checklist:**
   - [x] Codebase (data construction, detector & generator training, inference, evaluation)
