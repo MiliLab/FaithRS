@@ -40,8 +40,6 @@
 ---
 
 ## News & Release Plan
-
-- **[2026.12]** Accepted to **AAAI 2027**!
 - **[2026.10]** Paper available on [arXiv:2610.18369](https://arxiv.org/abs/2610.18369).
 - **Release Checklist:**
   - [x] Codebase (data construction, detector & generator training, inference, evaluation)
