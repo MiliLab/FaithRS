@@ -15,7 +15,7 @@
   Jing Zhang<sup>1,2,*</sup>,
   Xiang Feng<sup>1</sup>,
   Xiaoyu Tian<sup>3</sup>,
-  Haonan Guo<sup>1,2</sup>,
+  Haonan Guo<sup>2</sup>,
   Di Wang<sup>1,2</sup>,
   Zengmao Wang<sup>1</sup>,
   Bo Du<sup>1,2*</sup>
